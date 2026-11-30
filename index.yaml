@@ -146,6 +146,42 @@ entries:
     - mariadb-enterprise-operator-26.10.0.tgz
     version: 26.10.0
   - apiVersion: v2
+    appVersion: 26.6.10
+    created: "2026-11-30T15:32:16.019714434Z"
+    dependencies:
+    - condition: crds.enabled
+      name: mariadb-enterprise-operator-crds
+      repository: file://../mariadb-enterprise-operator-crds
+      version: 26.6.10
+    description: Run and operate MariaDB Enterprise in Kubernetes
+    digest: 057c8c3bffdd86d5b55f3a6211a800957991551f4c01fbc3732b18efc091013a
+    home: https://github.com/mariadb-corporation/mariadb-enterprise-operator-helm
+    icon: https://operator.mariadb.com/assets/mariadb_profile.svg
+    keywords:
+    - mariadb
+    - mysql
+    - operator
+    - mariadb-enterprise-operator
+    - database
+    - maxscale
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: operator@mariadb.com
+      name: MariaDB Corporation
+    - email: support@mariadb.com
+      name: Support
+    - email: sales-EMEA@mariadb.com
+      name: Sales EMEA
+    - email: sales-APAC@mariadb.com
+      name: Sales APAC
+    - email: sales-nam@mariadb.com
+      name: Sales Americas
+    name: mariadb-enterprise-operator
+    type: application
+    urls:
+    - mariadb-enterprise-operator-26.6.10.tgz
+    version: 26.6.10
+  - apiVersion: v2
     appVersion: 26.6.9
     created: "2026-11-20T09:40:13.886314916Z"
     dependencies:
@@ -1340,6 +1376,37 @@ entries:
     version: 26.10.0
   - apiVersion: v2
     appVersion: 0.0.0
+    created: "2026-11-30T15:32:16.206978516Z"
+    description: MariaDB Enterprise Operator CRDs
+    digest: 8465bf8a93bd9e976d35ed8e5b8f4fbd02285c830f5d6385c7b04a5f081b4f64
+    home: https://github.com/mariadb-corporation/mariadb-enterprise-operator-helm
+    icon: https://operator.mariadb.com/assets/mariadb_profile.svg
+    keywords:
+    - mariadb
+    - mysql
+    - operator
+    - mariadb-enterprise-operator
+    - database
+    - maxscale
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: operator@mariadb.com
+      name: MariaDB Corporation
+    - email: support@mariadb.com
+      name: Support
+    - email: sales-EMEA@mariadb.com
+      name: Sales EMEA
+    - email: sales-APAC@mariadb.com
+      name: Sales APAC
+    - email: sales-nam@mariadb.com
+      name: Sales Americas
+    name: mariadb-enterprise-operator-crds
+    type: application
+    urls:
+    - mariadb-enterprise-operator-crds-26.6.10.tgz
+    version: 26.6.10
+  - apiVersion: v2
+    appVersion: 0.0.0
     created: "2026-11-20T09:40:14.05153264Z"
     description: MariaDB Enterprise Operator CRDs
     digest: 04d0bd9648079e0ac53c4c65e5f844aa12c33b7f817610c25fd1ab77de4e59ec
@@ -2251,4 +2318,4 @@ entries:
     urls:
     - mariadb-enterprise-operator-crds-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-30T14:06:30.590071971Z"
+generated: "2026-11-30T15:32:16.207381222Z"
